@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>오늘의 우주 사진 (APOD)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>오늘의 우주 사진</h1>
+    <div class="date-picker">
+      <input type="date" id="date-input">
+      <button id="today-btn">오늘</button>
+    </div>
+  </header>
+
+  <main id="content">
+    <p id="status">불러오는 중...</p>
+
+    <article id="apod" class="hidden">
+      <div class="media-wrap">
+        <img id="apod-image" alt="">
+        <video id="apod-video-file" class="hidden" controls></video>
+        <iframe id="apod-video-embed" class="hidden" allowfullscreen></iframe>
+      </div>
+      <h2 id="apod-title"></h2>
+      <p id="apod-date"></p>
+      <p id="apod-explanation"></p>
+      <p id="apod-copyright"></p>
+    </article>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
